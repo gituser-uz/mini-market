@@ -1,0 +1,747 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    height: 1200px;
+    background-image: url(./images/IMAGE\ \(15\).png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card {
+    margin-top: 25px;
+    margin-left: 25px;
+}
+
+.card-2 {
+    display: flex;
+    gap: 35px;
+    margin-top: 29px;
+}
+
+a {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 17px;
+    line-height: 20.4px;
+    letter-spacing: 0.17px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a:hover {
+
+    text-decoration: none;
+    cursor: pointer;
+    transform: translateY(-05px);
+    background-color: transparent;
+}
+
+.btn-1 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 19.2px;
+    letter-spacing: 0.16px;
+    text-align: center;
+    width: 141px;
+    height: 39px;
+    color: black;
+    background-color: white;
+    border: none;
+    border-radius: 12px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: transparent;
+    transform: translateY(-05px);
+    background-color: green;
+    color: white;
+
+}
+
+.parag-2 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 46px;
+    line-height: 59.8px;
+    letter-spacing: 0.46px;
+    text-align: center;
+    color: white;
+    margin-top: 171px;
+}
+
+.parag-3 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 22px;
+    line-height: 33px;
+    letter-spacing: 0.22px;
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+}
+
+.btn-2 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 21.6px;
+    letter-spacing: 0.18px;
+    width: 141px;
+    height: 39px;
+    color: white;
+    background-color: #965CFF;
+    border: none;
+    border-radius: 12px;
+    margin-top: 20px;
+    margin-left: 600px;
+}
+
+.card-3 {
+    position: absolute;
+    left: 100px;
+    top: 600px;
+}
+
+.card-4 {
+    position: absolute;
+    left: 950px;
+    top: 600px;
+}
+
+.card-6 {
+    position: absolute;
+    left: 880px;
+    top: 700px;
+}
+
+.card-7 {
+    position: absolute;
+    top: 900px;
+}
+
+
+
+.section {
+    background-color: black;
+    width: 100%;
+}
+
+.img-command {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px 0px;
+    margin-top: 650px;
+    background-color: #000;
+    margin-left: 00px;
+}
+
+.box-2 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.parag-4 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 32px;
+    line-height: 38.4px;
+    letter-spacing: 0%;
+    margin-top: 150px;
+}
+
+.parag-5 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 30.6px;
+    letter-spacing: 0.18px;
+    margin-top: 20px;
+}
+
+.card-9 {
+    margin-top: 100px;
+}
+
+.box-3 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.parag-6 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 32px;
+    line-height: 38.4px;
+    letter-spacing: 0%;
+    margin-right: 150px;
+    margin-top: 20px;
+}
+
+.parag-7 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 30.6px;
+    letter-spacing: 0.18px;
+    margin-top: 60px;
+}
+
+.card-10 {
+    margin-left: -90px;
+}
+
+.box-4 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.parag-8 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 32px;
+    line-height: 38.4px;
+    letter-spacing: 0%;
+    margin-top: 100px;
+    margin-left: 100px;
+
+}
+
+.parag-9 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 30.6px;
+    letter-spacing: 0.18px;
+    margin-top: 20px;
+    margin-left: 100px;
+}
+
+.card-12 {
+    margin-right: 150px;
+}
+
+.container-4 {
+    width: 100%;
+    height: 526px;
+    background-image: url(./images/IMAGE\ \(15\).png);
+    border-radius: 50px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.parag-10 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 46px;
+    line-height: 59.8px;
+    letter-spacing: 0.46px;
+    color: white;
+    margin-top: 100px;
+}
+
+.box-5 {
+    margin-top: 100px;
+    margin-left: 180px;
+}
+
+.container-5 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-3 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 21.6px;
+    letter-spacing: 0.18px;
+    width: 141px;
+    height: 39px;
+    color: white;
+    background-color: #965CFF;
+    border: none;
+    border-radius: 12px;
+    margin-top: 50px;
+    margin-left: -0px;
+}
+
+.parag-11 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12px;
+    line-height: 15.6px;
+    letter-spacing: 0%;
+    color: white;
+    margin-top: 10px;
+}
+
+.box-6 {
+    position: absolute;
+    top: 171px;
+    left: 830px;
+}
+
+.parag-12 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 43px;
+    line-height: 59.8px;
+    letter-spacing: 1.3px;
+    text-align: center;
+    margin-top: 700px;
+}
+
+.parag-13 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 20.8px;
+    letter-spacing: 0%;
+}
+
+.box-7 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.card-13 {
+    margin-top: 200px;
+}
+
+.card-14 {
+    margin-top: 200px;
+}
+
+.parag-21 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 29px;
+    line-height: 39px;
+    letter-spacing: 0.3px;
+    margin-top: -550px;
+    color: white;
+    margin-left: 60px;
+}
+
+.parag-22 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 27px;
+    letter-spacing: 0.18px;
+    color: white;
+    margin-top: 10px;
+    margin-left: 60px;
+}
+
+.parag-23 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 50px;
+    line-height: 65px;
+    letter-spacing: 0%;
+    margin-top: 10px;
+    color: white;
+    margin-left: 60px;
+}
+
+.btn-5 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 17px;
+    line-height: 28.9px;
+    letter-spacing: 0.17px;
+    text-align: center;
+    width: 365px;
+    height: 48px;
+    margin-top: 10px;
+    margin-left: 50px;
+    border-radius: 15px;
+    border: none;
+}
+
+.parag-24 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 28.9px;
+    letter-spacing: 0.17px;
+    margin-top: 10px;
+    margin-left: 60px;
+    color: white;
+
+}
+
+.parag-14 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 29px;
+    line-height: 39px;
+    letter-spacing: 0.3px;
+    margin-top: -433px;
+    color: black;
+    margin-left: 60px;
+}
+.parag-15 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 27px;
+    letter-spacing: 0.18px;
+    color: black;
+    margin-top: 10px;
+    margin-left: 60px;
+}
+
+.parag-16 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 50px;
+    line-height: 65px;
+    letter-spacing: 0%;
+    margin-top: 10px;
+    color: black;
+    margin-left: 60px;
+}
+
+.btn-6 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 17px;
+    line-height: 28.9px;
+    letter-spacing: 0.17px;
+    text-align: center;
+    width: 365px;
+    height: 48px;
+    margin-top: 10px;
+    margin-left: 50px;
+    border-radius: 15px;
+    border: none;
+    background-color: #965CFF;
+}
+
+.parag-17 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 28.9px;
+    letter-spacing: 0.17px;
+    margin-top: 10px;
+    margin-left: 60px;
+    color: black;
+
+}
+
+.footer-section{
+    width: 100%;
+    height: 600px;
+    background-image: url(./images/Rectangle\ \(10\).png);
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.parag-25{
+ font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 15px;
+line-height: 19.2px;
+letter-spacing: 0.16px;
+color: #FFFFFF;
+margin-top: 10px;
+margin-left: 10px;
+}
+
+.btn-7{
+    width: 98px;
+    height: 22px;
+    border:none;
+    background-color: #965CFF;
+    margin-top: 10px;
+    border-radius: 15px;
+}
+
+input{
+    margin-left: 10px;
+      width: 208px;
+    height: 22px;
+    border:none;
+    background-color: gray;
+    margin-top: 10px;
+    border-radius: 15px;
+    border: none;
+}
+
+.parag-27{
+    font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 13px;
+line-height: 15.6px;
+letter-spacing: 0.13px;
+text-align: right;
+color: white;
+
+}
+
+.card-15{
+    margin-top: 100px;
+}
+
+.parag-28{
+font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 20.4px;
+letter-spacing: 0.17px;
+color: white;
+}
+
+.parag-29{
+    font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 20.4px;
+letter-spacing: 0.17px;
+color: white;
+}
+.parag-30{
+    font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 20.4px;
+letter-spacing: 0.17px;
+color: white;
+}
+
+.parag-31{
+    font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 13px;
+line-height: 15.6px;
+letter-spacing: 0.13px;
+text-align: right;
+color: gray ;
+margin-top: 300px;
+
+}
+
+.card-17{
+    display:flex;
+    gap:40px;
+    margin-top: 100px;
+}
+
+.parag-26{
+       font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 13px;
+line-height: 15.6px;
+letter-spacing: 0.13px;
+margin-left: 10px;
+color: gray ;
+margin-top: 220px;
+
+}
+
+
+
+
+
+/* RESPONSIVE — 768px dan kichik ekranlar uchun */
+@media (max-width: 768px) {
+
+    .container {
+        height: auto;
+    }
+
+    .nav {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .card-2 {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .parag-2 {
+        font-size: 28px;
+        margin-top: 80px;
+        padding: 0 10px;
+    }
+
+    .parag-3 {
+        font-size: 16px;
+        padding: 0 10px;
+    }
+
+    .btn-2 {
+        margin-left: 0;
+        display: block;
+        margin: 20px auto;
+    }
+
+    /* Absolyut joylashgan elementlarga responsive */
+    .card-3,
+    .card-4,
+    .card-6,
+    .card-7 {
+        position: static;
+        margin: 20px auto;
+        text-align: center;
+    }
+
+    .img-command {
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 200px;
+    }
+
+    .box-2,
+    .box-3,
+    .box-4,
+    .container-5,
+    .box-7 {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .parag-4,
+    .parag-6,
+    .parag-8,
+    .parag-12 {
+        text-align: center;
+        margin: 20px 0;
+    }
+
+    .card-10,
+    .card-12 {
+        margin: 0 auto;
+    }
+
+    .container-4 {
+        height: auto;
+        border-radius: 20px;
+    }
+
+    .box-5 {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .box-6 {
+        position: static;
+        margin: 20px auto;
+    }
+
+    .btn-3,
+    .btn-5,
+    .btn-6 {
+        width: 90%;
+        margin-left: 5%;
+    }
+
+    .footer-section {
+        height: auto;
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 0;
+        background-size: cover;
+    }
+
+    .card-17 {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    input {
+        width: 80%;
+        margin: auto;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .parag-2 {
+        font-size: 24px;
+    }
+
+    .parag-3 {
+        font-size: 14px;
+    }
+
+    a {
+        font-size: 14px;
+    }
+
+    .btn-1 {
+        width: 120px;
+        height: 35px;
+    }
+
+    .btn-2,
+    .btn-3,
+    .btn-5,
+    .btn-6 {
+        height: 40px;
+        font-size: 14px;
+    }
+
+    .footer-section {
+        padding: 20px;
+    }
+}
